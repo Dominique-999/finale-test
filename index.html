@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Catalogue Produits Cosmétiques</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1><i class="fas fa-spa"></i> Catalogue Cosmétiques</h1>
+            <p>Découvrez notre sélection de produits de beauté</p>
+        </header>
+
+        <div class="filters-section">
+            <div class="search-container">
+                <i class="fas fa-search"></i>
+                <input type="text" id="searchInput" placeholder="Rechercher un produit...">
+            </div>
+
+            <div class="filters-container">
+                <div class="filter-group">
+                    <label for="categoryFilter">Catégorie:</label>
+                    <select id="categoryFilter">
+                        <option value="">Toutes les catégories</option>
+                        <option value="maquillage">Maquillage</option>
+                        <option value="soin">Soin du visage</option>
+                        <option value="parfum">Parfum</option>
+                        <option value="cheveux">Soin des cheveux</option>
+                    </select>
+                </div>
+
+                <div class="filter-group">
+                    <label for="brandFilter">Marque:</label>
+                    <select id="brandFilter">
+                        <option value="">Toutes les marques</option>
+                        <option value="Chanel">Chanel</option>
+                        <option value="Dior">Dior</option>
+                        <option value="L'Oréal">L'Oréal</option>
+                        <option value="Lancôme">Lancôme</option>
+                        <option value="YSL">YSL</option>
+                        <option value="MAC">MAC</option>
+                    </select>
+                </div>
+
+                <div class="filter-group">
+                    <label for="priceFilter">Prix max:</label>
+                    <input type="range" id="priceFilter" min="0" max="5000" value="5000">
+                    <span id="priceValue">5000 FCFA</span>
+                </div>
+
+                <div class="filter-group">
+                    <label for="sortFilter">Trier par:</label>
+                    <select id="sortFilter">
+                        <option value="">Par défaut</option>
+                        <option value="price-asc">Prix croissant</option>
+                        <option value="price-desc">Prix décroissant</option>
+                        <option value="name-asc">Nom A-Z</option>
+                        <option value="name-desc">Nom Z-A</option>
+                    </select>
+                </div>
+
+                <button id="resetFilters" class="reset-btn">
+                    <i class="fas fa-undo"></i> Réinitialiser
+                </button>
+            </div>
+        </div>
+
+        <div class="results-info">
+            <span id="resultsCount">0 produits trouvés</span>
+        </div>
+
+        <div class="products-grid" id="productsGrid">
+            <!-- Les produits seront générés dynamiquement par JavaScript -->
+        </div>
+
+        <div class="no-results" id="noResults" style="display: none;">
+            <i class="fas fa-search"></i>
+            <h3>Aucun produit trouvé</h3>
+            <p>Essayez de modifier vos critères de recherche</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
